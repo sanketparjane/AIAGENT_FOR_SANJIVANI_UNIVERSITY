@@ -4,16 +4,8 @@
 **Department of Artificial Intelligence & Machine Learning** | **School of Engineering & Technology**  
 **Sanjivani University** | Semester-V, Academic Year 2025–2026  
 
----
 
-## 👥 Project Team
-- **Parjane Sanket** (2124UMLM2044)
-- **Wadale Soham** (2124UMLM2081)
-- **Jagtap Gayatri** (2124UMLF2061)
 
-**Guided By:** Prof. Kushagra Joshi
-
----
 
 ## 📝 Abstract
 This project focuses on developing a WhatsApp-based AI Agent for Sanjivani University using workflow automation and conversational AI.
